@@ -1,0 +1,13 @@
+=How to use aaplot=
+
+== Examples ==
+{{{
+make all
+}}}
+
+== Basic ==
+Write c-file, include aaplot
+{{{
+#include "aaplot.h"
+}}}
+Compile (check from Makefile how examples are compiled)
